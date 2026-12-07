@@ -71,6 +71,7 @@ ask your coding agent to use `$dmr-upgrade` to upgrade a project.
   together with other data, #1888
 - Added `dmr.exceptions.CSRFError`, so it can be used and customized
   with our CSRF workflow, #1897
+- Added Hungarian (`hu`) translation, #718
 
 ### Bugfixes
 

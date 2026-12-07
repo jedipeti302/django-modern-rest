@@ -1,0 +1,157 @@
+# django-modern-rest.
+# Copyright (C) 2026, wemake.services
+# This file is distributed under the same license as the django-modern-rest package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: django-modern-rest 0.3.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-05 20:44+0300\n"
+"PO-Revision-Date: 2026-12-07 10:00+0100\n"
+"Last-Translator: \n"
+"Language-Team: Hungarian\n"
+"Language: hu\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, python-brace-format
+msgid ""
+"Path {cls} with field_model={field_model} does not allow unnamed path "
+"parameters args={args}"
+msgstr ""
+"A(z) {cls} útvonal (field_model={field_model}) nem enged névtelen "
+"útvonalparamétereket (args={args})"
+
+#, python-brace-format
+msgid ""
+"Trying to parse files with {parser_name} that does not support "
+"SupportsFileParsing protocol"
+msgstr ""
+"Fájlok feldolgozása olyan {parser_name} elemzővel, amely nem támogatja a "
+"SupportsFileParsing protokollt"
+
+#, python-brace-format
+msgid "Method {method} is not allowed, allowed: {allowed}"
+msgstr "A(z) {method} metódus nem engedélyezett, engedélyezettek: {allowed}"
+
+msgid "Raised when internal error happens"
+msgstr "Belső hiba esetén keletkezik"
+
+msgid "Internal server error"
+msgstr "Belső szerverhiba"
+
+msgid "Raised when path does not exist"
+msgstr "Akkor keletkezik, ha az útvonal nem létezik"
+
+msgid "Page not found"
+msgstr "Az oldal nem található"
+
+msgid "Raised when provided `Accept` header cannot be satisfied"
+msgstr ""
+"Akkor keletkezik, ha a megadott `Accept` fejlécnek nem lehet megfelelni"
+
+msgid "Not acceptable"
+msgstr "Nem elfogadható"
+
+msgid "Raised when auth was not successful"
+msgstr "Akkor keletkezik, ha a hitelesítés sikertelen"
+
+msgid "Not authenticated"
+msgstr "Nincs hitelesítve"
+
+msgid "Raised when throttling rate was hit"
+msgstr "Akkor keletkezik, ha a kérések száma elérte a korlátot"
+
+msgid "Too many requests"
+msgstr "Túl sok kérés"
+
+msgid "Raised when CSRF check fails"
+msgstr "Akkor keletkezik, ha a CSRF-ellenőrzés sikertelen"
+
+msgid "CSRF Failed."
+msgstr "Sikertelen CSRF-ellenőrzés."
+
+msgid "Raised when request components cannot be parsed"
+msgstr "Akkor keletkezik, ha a kérés részei nem dolgozhatók fel"
+
+msgid "Raised when returned response does not match the response schema"
+msgstr ""
+"Akkor keletkezik, ha a visszaadott válasz nem felel meg a válaszsémának"
+
+msgid ""
+"HTTP requests with the 'application/x-www-form-urlencoded' content type must "
+"be UTF-8 encoded."
+msgstr ""
+"Az 'application/x-www-form-urlencoded' tartalomtípusú HTTP-kéréseknek UTF-8 "
+"kódolásúnak kell lenniük."
+
+#, python-brace-format
+msgid ""
+"Negotiated renderer {renderer_type} does not match returned content-type "
+"{content_type}"
+msgstr ""
+"Az egyeztetett {renderer_type} megjelenítő nem egyezik a visszaadott "
+"{content_type} tartalomtípussal"
+
+#, python-brace-format
+msgid ""
+"Cannot serialize response body with accepted types {accepted_types}, "
+"supported={supported}"
+msgstr ""
+"A válasz törzse nem szerializálható az elfogadott {accepted_types} "
+"típusokkal, támogatottak={supported}"
+
+#, python-brace-format
+msgid ""
+"Cannot parse request body with content type {content_type}, "
+"expected={expected}"
+msgstr ""
+"A kérés törzse nem dolgozható fel a(z) {content_type} tartalomtípussal, "
+"várt={expected}"
+
+msgid "Invalid cursor"
+msgstr "Érvénytelen kurzor"
+
+#, python-brace-format
+msgid "CSRF Failed: {reason}"
+msgstr "Sikertelen CSRF-ellenőrzés: {reason}"
+
+msgid "BlocklistedJWToken"
+msgstr "Tiltólistás JWT-token"
+
+msgid "BlocklistedJWTokens"
+msgstr "Tiltólistás JWT-tokenek"
+
+msgid "Name"
+msgstr "Név"
+
+msgid "Token hash"
+msgstr "Token-hash"
+
+msgid "Expires at"
+msgstr "Lejárat ideje"
+
+msgid "Revoked at"
+msgstr "Visszavonás ideje"
+
+msgid "Last used at"
+msgstr "Utolsó használat ideje"
+
+msgid "Created at"
+msgstr "Létrehozás ideje"
+
+msgid "Updated at"
+msgstr "Módosítás ideje"
+
+msgid "Token"
+msgstr "Token"
+
+msgid "Tokens"
+msgstr "Tokenek"
+
+#, python-brace-format
+msgid "Value {value} of type {type} is not supported for {target_type}"
+msgstr ""
+"A(z) {type} típusú {value} érték nem támogatott a(z) {target_type} típushoz"
